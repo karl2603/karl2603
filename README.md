@@ -42,7 +42,7 @@
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 ## ⬢ Cloud & Deployment
-![AWS](https://img.shields.io/badge/AWS-%23232F3E.svg?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-%23232F3E.svg?style=for-the-badge&logo=data:image/svg%2bxml;base64,PASTE_HERE)
 ![Docker](https://img.shields.io/badge/docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
@@ -60,9 +60,9 @@
 
 # 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=karl2603&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=karl2603&show_icons=true&theme=tokyonight)
 ![GitHub Streak](https://streak-stats.demolab.com?user=karl2603&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=karl2603&layout=compact&theme=tokyonight&exclude_repo=Resume_Analyzer,Novaport-AI)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=karl2603&layout=compact&theme=tokyonight&exclude_repo=Resume_Analyzer,Novaport-AI)
 
 ---
 
